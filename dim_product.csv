@@ -1,0 +1,11 @@
+ProductID,Product,Category,UnitPrice,UnitCost
+1,Laptop,Electronics,52000,38890
+2,Smartphone,Electronics,18000,11250
+3,Headphones,Electronics,2200,1485
+4,Monitor,Electronics,11000,7311
+5,Office Chair,Furniture,6500,4987
+6,Study Desk,Furniture,8200,6194
+7,Bookshelf,Furniture,4300,3433
+8,Notebook Pack,Stationery,250,159
+9,Pen Set,Stationery,180,127
+10,Backpack,Stationery,1400,876

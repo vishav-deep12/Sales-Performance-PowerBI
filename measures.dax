@@ -1,0 +1,15 @@
+Total Sales = SUM ( fact_sales[SalesAmount] )
+
+Total Cost = SUM ( fact_sales[CostAmount] )
+
+Total Profit = [Total Sales] - [Total Cost]
+
+Profit Margin % = DIVIDE ( [Total Profit], [Total Sales] )
+
+Total Orders = DISTINCTCOUNT ( fact_sales[OrderID] )
+
+Average Order Value = DIVIDE ( [Total Sales], [Total Orders] )
+
+Sales LY = CALCULATE ( [Total Sales], SAMEPERIODLASTYEAR ( dim_date[Date] ) )
+
+Sales YoY % = DIVIDE ( [Total Sales] - [Sales LY], [Sales LY] )
